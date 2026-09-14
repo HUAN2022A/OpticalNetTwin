@@ -1,0 +1,59 @@
+# ===== Unity 标准忽略 =====
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+/.utmp/
+
+# IDE / 工程文件（Unity 自动生成）
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+.vs/
+.idea/
+.vsconfig
+
+# 构建产物
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# 崩溃报告
+sysinfo.txt
+crashlytics-build.properties
+
+# ===== 本项目特有 =====
+# 工作流运行日记（含本机绝对路径）
+/.zcode/
+
+# SDK 装配期间的临时停放目录
+/_parked/
+
+# Meta 开发者代理设置：含访问令牌与内网地址，由 SDK 自动重生成 —— 禁止入库
+/Assets/Resources/DevAgentSettings.asset
+/Assets/Resources/DevAgentSettings.asset.meta
+
+# Meta XR Simulator / OpenXR API 层二进制（约 7MB，SDK 自动重生成；波浪号目录 Unity 不导入）
+/Assets/XR/APILayers~/
+
+# 签名密钥（本项目使用 Unity 调试 keystore，此处为防御性排除）
+*.keystore
+*.jks

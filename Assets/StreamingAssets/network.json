@@ -1,0 +1,788 @@
+{
+  "nodes": [
+    {
+      "id": "core-n",
+      "type": "core",
+      "name": "核心传输站(北)",
+      "x": 0,
+      "z": 14
+    },
+    {
+      "id": "core-e",
+      "type": "core",
+      "name": "核心传输站(东)",
+      "x": 23,
+      "z": 1
+    },
+    {
+      "id": "core-s",
+      "type": "core",
+      "name": "核心传输站(南)",
+      "x": -2,
+      "z": -14
+    },
+    {
+      "id": "core-w",
+      "type": "core",
+      "name": "核心传输站(西)",
+      "x": -23,
+      "z": 0
+    },
+    {
+      "id": "olt-a",
+      "type": "olt",
+      "name": "A局机房(OLT)",
+      "x": -25,
+      "z": 7
+    },
+    {
+      "id": "olt-b",
+      "type": "olt",
+      "name": "B局机房(OLT)",
+      "x": 25,
+      "z": -7
+    },
+    {
+      "id": "xcb-a1",
+      "type": "crossbox",
+      "name": "环湖路1号光交箱",
+      "x": -34,
+      "z": -10
+    },
+    {
+      "id": "xcb-a2",
+      "type": "crossbox",
+      "name": "创新路1号光交箱",
+      "x": -13,
+      "z": 19
+    },
+    {
+      "id": "xcb-b1",
+      "type": "crossbox",
+      "name": "科技大道2号光交箱",
+      "x": 33,
+      "z": 10
+    },
+    {
+      "id": "xcb-b2",
+      "type": "crossbox",
+      "name": "滨江路2号光交箱",
+      "x": 12,
+      "z": -18
+    },
+    {
+      "id": "spl-a1-1",
+      "type": "splitter",
+      "name": "环湖路1号光交箱-1#分光器",
+      "x": -37,
+      "z": -13
+    },
+    {
+      "id": "spl-a1-2",
+      "type": "splitter",
+      "name": "环湖路1号光交箱-2#分光器",
+      "x": -32,
+      "z": -15
+    },
+    {
+      "id": "spl-a2-1",
+      "type": "splitter",
+      "name": "创新路1号光交箱-1#分光器",
+      "x": -18,
+      "z": 22
+    },
+    {
+      "id": "spl-a2-2",
+      "type": "splitter",
+      "name": "创新路1号光交箱-2#分光器",
+      "x": -8,
+      "z": 15
+    },
+    {
+      "id": "spl-b1-1",
+      "type": "splitter",
+      "name": "科技大道2号光交箱-1#分光器",
+      "x": 37,
+      "z": 12
+    },
+    {
+      "id": "spl-b1-2",
+      "type": "splitter",
+      "name": "科技大道2号光交箱-2#分光器",
+      "x": 30,
+      "z": 16
+    },
+    {
+      "id": "spl-b2-1",
+      "type": "splitter",
+      "name": "滨江路2号光交箱-1#分光器",
+      "x": 16,
+      "z": -21
+    },
+    {
+      "id": "spl-b2-2",
+      "type": "splitter",
+      "name": "滨江路2号光交箱-2#分光器",
+      "x": 7,
+      "z": -16
+    },
+    {
+      "id": "ont-01",
+      "type": "ont",
+      "name": "湖畔花园1栋-家宽",
+      "x": -39,
+      "z": -9
+    },
+    {
+      "id": "ont-02",
+      "type": "ont",
+      "name": "湖畔花园2栋-家宽",
+      "x": -35,
+      "z": -9
+    },
+    {
+      "id": "ont-03",
+      "type": "ont",
+      "name": "湖畔花园3栋-家宽",
+      "x": -40,
+      "z": -16
+    },
+    {
+      "id": "ont-04",
+      "type": "ont",
+      "name": "湖畔花园5栋-家宽",
+      "x": -34,
+      "z": -17
+    },
+    {
+      "id": "ont-05",
+      "type": "ont",
+      "name": "湖畔花园6栋-家宽",
+      "x": -28,
+      "z": -13
+    },
+    {
+      "id": "ont-06",
+      "type": "ont",
+      "name": "湖畔花园7栋-家宽",
+      "x": -29,
+      "z": -19
+    },
+    {
+      "id": "ont-07",
+      "type": "ont",
+      "name": "湖景酒店-专线",
+      "x": -36,
+      "z": -20
+    },
+    {
+      "id": "ont-08",
+      "type": "ont",
+      "name": "环湖路基站-基站",
+      "x": -27,
+      "z": -17
+    },
+    {
+      "id": "ont-09",
+      "type": "ont",
+      "name": "创新公寓A座-家宽",
+      "x": -23,
+      "z": 24
+    },
+    {
+      "id": "ont-10",
+      "type": "ont",
+      "name": "创新公寓B座-家宽",
+      "x": -23,
+      "z": 19
+    },
+    {
+      "id": "ont-11",
+      "type": "ont",
+      "name": "创新公寓C座-家宽",
+      "x": -14,
+      "z": 23
+    },
+    {
+      "id": "ont-12",
+      "type": "ont",
+      "name": "科创孵化园-专线",
+      "x": -10,
+      "z": 23
+    },
+    {
+      "id": "ont-13",
+      "type": "ont",
+      "name": "大学城1号宿舍楼-家宽",
+      "x": -14,
+      "z": 12
+    },
+    {
+      "id": "ont-14",
+      "type": "ont",
+      "name": "大学城2号宿舍楼-家宽",
+      "x": -8,
+      "z": 10
+    },
+    {
+      "id": "ont-15",
+      "type": "ont",
+      "name": "大学城教师公寓-家宽",
+      "x": -12,
+      "z": 15
+    },
+    {
+      "id": "ont-16",
+      "type": "ont",
+      "name": "创新路基站-基站",
+      "x": -3,
+      "z": 19
+    },
+    {
+      "id": "ont-17",
+      "type": "ont",
+      "name": "科技园员工公寓1栋-家宽",
+      "x": 40,
+      "z": 15
+    },
+    {
+      "id": "ont-18",
+      "type": "ont",
+      "name": "科技园员工公寓2栋-家宽",
+      "x": 35,
+      "z": 17
+    },
+    {
+      "id": "ont-19",
+      "type": "ont",
+      "name": "科技园员工公寓3栋-家宽",
+      "x": 40,
+      "z": 9
+    },
+    {
+      "id": "ont-20",
+      "type": "ont",
+      "name": "数创大厦-专线",
+      "x": 34,
+      "z": 8
+    },
+    {
+      "id": "ont-21",
+      "type": "ont",
+      "name": "人才家园1栋-家宽",
+      "x": 26,
+      "z": 19
+    },
+    {
+      "id": "ont-22",
+      "type": "ont",
+      "name": "人才家园2栋-家宽",
+      "x": 33,
+      "z": 20
+    },
+    {
+      "id": "ont-23",
+      "type": "ont",
+      "name": "人才家园3栋-家宽",
+      "x": 25,
+      "z": 13
+    },
+    {
+      "id": "ont-24",
+      "type": "ont",
+      "name": "人才家园4栋-家宽",
+      "x": 28,
+      "z": 22
+    },
+    {
+      "id": "ont-25",
+      "type": "ont",
+      "name": "滨江花园1栋-家宽",
+      "x": 20,
+      "z": -23
+    },
+    {
+      "id": "ont-26",
+      "type": "ont",
+      "name": "滨江花园2栋-家宽",
+      "x": 12,
+      "z": -24
+    },
+    {
+      "id": "ont-27",
+      "type": "ont",
+      "name": "滨江花园3栋-家宽",
+      "x": 21,
+      "z": -18
+    },
+    {
+      "id": "ont-28",
+      "type": "ont",
+      "name": "滨江东路基站-基站",
+      "x": 15,
+      "z": -25
+    },
+    {
+      "id": "ont-29",
+      "type": "ont",
+      "name": "滨江商业街-专线",
+      "x": 3,
+      "z": -19
+    },
+    {
+      "id": "ont-30",
+      "type": "ont",
+      "name": "高新区基站-基站",
+      "x": 11,
+      "z": -12
+    },
+    {
+      "id": "ont-31",
+      "type": "ont",
+      "name": "滨江花园5栋-家宽",
+      "x": 4,
+      "z": -13
+    },
+    {
+      "id": "ont-32",
+      "type": "ont",
+      "name": "滨江花园6栋-家宽",
+      "x": 10,
+      "z": -20
+    }
+  ],
+  "links": [
+    {
+      "id": "lk-001",
+      "from": "core-n",
+      "to": "core-e",
+      "kind": "backbone",
+      "lengthKm": 2.19,
+      "lossDb": 1.09
+    },
+    {
+      "id": "lk-002",
+      "from": "core-e",
+      "to": "core-s",
+      "kind": "backbone",
+      "lengthKm": 2.36,
+      "lossDb": 1.01
+    },
+    {
+      "id": "lk-003",
+      "from": "core-s",
+      "to": "core-w",
+      "kind": "backbone",
+      "lengthKm": 2.19,
+      "lossDb": 1.16
+    },
+    {
+      "id": "lk-004",
+      "from": "core-w",
+      "to": "core-n",
+      "kind": "backbone",
+      "lengthKm": 2.33,
+      "lossDb": 1.08
+    },
+    {
+      "id": "lk-005",
+      "from": "olt-a",
+      "to": "core-w",
+      "kind": "aggregate",
+      "lengthKm": 0.58,
+      "lossDb": 0.83
+    },
+    {
+      "id": "lk-006",
+      "from": "olt-a",
+      "to": "core-n",
+      "kind": "aggregate",
+      "lengthKm": 2.16,
+      "lossDb": 1.36
+    },
+    {
+      "id": "lk-007",
+      "from": "olt-b",
+      "to": "core-e",
+      "kind": "aggregate",
+      "lengthKm": 0.67,
+      "lossDb": 0.88
+    },
+    {
+      "id": "lk-008",
+      "from": "olt-b",
+      "to": "core-s",
+      "kind": "aggregate",
+      "lengthKm": 2.32,
+      "lossDb": 1.33
+    },
+    {
+      "id": "lk-009",
+      "from": "olt-a",
+      "to": "xcb-a1",
+      "kind": "aggregate",
+      "lengthKm": 1.64,
+      "lossDb": 1.07
+    },
+    {
+      "id": "lk-010",
+      "from": "olt-a",
+      "to": "xcb-a2",
+      "kind": "aggregate",
+      "lengthKm": 1.4,
+      "lossDb": 1.1
+    },
+    {
+      "id": "lk-011",
+      "from": "olt-b",
+      "to": "xcb-b1",
+      "kind": "aggregate",
+      "lengthKm": 1.48,
+      "lossDb": 1.11
+    },
+    {
+      "id": "lk-012",
+      "from": "olt-b",
+      "to": "xcb-b2",
+      "kind": "aggregate",
+      "lengthKm": 1.33,
+      "lossDb": 0.98
+    },
+    {
+      "id": "lk-013",
+      "from": "xcb-a1",
+      "to": "spl-a1-1",
+      "kind": "access",
+      "lengthKm": 0.35,
+      "lossDb": 1.11
+    },
+    {
+      "id": "lk-014",
+      "from": "xcb-a1",
+      "to": "spl-a1-2",
+      "kind": "access",
+      "lengthKm": 0.46,
+      "lossDb": 1.19
+    },
+    {
+      "id": "lk-015",
+      "from": "xcb-a2",
+      "to": "spl-a2-1",
+      "kind": "access",
+      "lengthKm": 0.49,
+      "lossDb": 1.18
+    },
+    {
+      "id": "lk-016",
+      "from": "xcb-a2",
+      "to": "spl-a2-2",
+      "kind": "access",
+      "lengthKm": 0.54,
+      "lossDb": 1.19
+    },
+    {
+      "id": "lk-017",
+      "from": "xcb-b1",
+      "to": "spl-b1-1",
+      "kind": "access",
+      "lengthKm": 0.39,
+      "lossDb": 1.36
+    },
+    {
+      "id": "lk-018",
+      "from": "xcb-b1",
+      "to": "spl-b1-2",
+      "kind": "access",
+      "lengthKm": 0.58,
+      "lossDb": 1.41
+    },
+    {
+      "id": "lk-019",
+      "from": "xcb-b2",
+      "to": "spl-b2-1",
+      "kind": "access",
+      "lengthKm": 0.41,
+      "lossDb": 1.21
+    },
+    {
+      "id": "lk-020",
+      "from": "xcb-b2",
+      "to": "spl-b2-2",
+      "kind": "access",
+      "lengthKm": 0.47,
+      "lossDb": 1.28
+    },
+    {
+      "id": "lk-021",
+      "from": "spl-a1-1",
+      "to": "ont-01",
+      "kind": "access",
+      "lengthKm": 0.36,
+      "lossDb": 1.28
+    },
+    {
+      "id": "lk-022",
+      "from": "spl-a1-1",
+      "to": "ont-02",
+      "kind": "access",
+      "lengthKm": 0.36,
+      "lossDb": 1.3
+    },
+    {
+      "id": "lk-023",
+      "from": "spl-a1-1",
+      "to": "ont-03",
+      "kind": "access",
+      "lengthKm": 0.35,
+      "lossDb": 1.3
+    },
+    {
+      "id": "lk-024",
+      "from": "spl-a1-1",
+      "to": "ont-04",
+      "kind": "access",
+      "lengthKm": 0.41,
+      "lossDb": 1.18
+    },
+    {
+      "id": "lk-025",
+      "from": "spl-a1-2",
+      "to": "ont-05",
+      "kind": "access",
+      "lengthKm": 0.39,
+      "lossDb": 1.27
+    },
+    {
+      "id": "lk-026",
+      "from": "spl-a1-2",
+      "to": "ont-06",
+      "kind": "access",
+      "lengthKm": 0.4,
+      "lossDb": 1.13
+    },
+    {
+      "id": "lk-027",
+      "from": "spl-a1-2",
+      "to": "ont-07",
+      "kind": "access",
+      "lengthKm": 0.53,
+      "lossDb": 1.36
+    },
+    {
+      "id": "lk-028",
+      "from": "spl-a1-2",
+      "to": "ont-08",
+      "kind": "access",
+      "lengthKm": 0.45,
+      "lossDb": 1.15
+    },
+    {
+      "id": "lk-029",
+      "from": "spl-a2-1",
+      "to": "ont-09",
+      "kind": "access",
+      "lengthKm": 0.44,
+      "lossDb": 1.14
+    },
+    {
+      "id": "lk-030",
+      "from": "spl-a2-1",
+      "to": "ont-10",
+      "kind": "access",
+      "lengthKm": 0.47,
+      "lossDb": 1.31
+    },
+    {
+      "id": "lk-031",
+      "from": "spl-a2-1",
+      "to": "ont-11",
+      "kind": "access",
+      "lengthKm": 0.35,
+      "lossDb": 1.14
+    },
+    {
+      "id": "lk-032",
+      "from": "spl-a2-1",
+      "to": "ont-12",
+      "kind": "access",
+      "lengthKm": 0.63,
+      "lossDb": 1.25
+    },
+    {
+      "id": "lk-033",
+      "from": "spl-a2-2",
+      "to": "ont-13",
+      "kind": "access",
+      "lengthKm": 0.59,
+      "lossDb": 1.35
+    },
+    {
+      "id": "lk-034",
+      "from": "spl-a2-2",
+      "to": "ont-14",
+      "kind": "access",
+      "lengthKm": 0.41,
+      "lossDb": 1.2
+    },
+    {
+      "id": "lk-035",
+      "from": "spl-a2-2",
+      "to": "ont-15",
+      "kind": "access",
+      "lengthKm": 0.33,
+      "lossDb": 1.19
+    },
+    {
+      "id": "lk-036",
+      "from": "spl-a2-2",
+      "to": "ont-16",
+      "kind": "access",
+      "lengthKm": 0.54,
+      "lossDb": 1.19
+    },
+    {
+      "id": "lk-037",
+      "from": "spl-b1-1",
+      "to": "ont-17",
+      "kind": "access",
+      "lengthKm": 0.33,
+      "lossDb": 1.34
+    },
+    {
+      "id": "lk-038",
+      "from": "spl-b1-1",
+      "to": "ont-18",
+      "kind": "access",
+      "lengthKm": 0.43,
+      "lossDb": 1.33
+    },
+    {
+      "id": "lk-039",
+      "from": "spl-b1-1",
+      "to": "ont-19",
+      "kind": "access",
+      "lengthKm": 0.36,
+      "lossDb": 1.16
+    },
+    {
+      "id": "lk-040",
+      "from": "spl-b1-1",
+      "to": "ont-20",
+      "kind": "access",
+      "lengthKm": 0.43,
+      "lossDb": 1.31
+    },
+    {
+      "id": "lk-041",
+      "from": "spl-b1-2",
+      "to": "ont-21",
+      "kind": "access",
+      "lengthKm": 0.42,
+      "lossDb": 1.25
+    },
+    {
+      "id": "lk-042",
+      "from": "spl-b1-2",
+      "to": "ont-22",
+      "kind": "access",
+      "lengthKm": 0.42,
+      "lossDb": 1.26
+    },
+    {
+      "id": "lk-043",
+      "from": "spl-b1-2",
+      "to": "ont-23",
+      "kind": "access",
+      "lengthKm": 0.5,
+      "lossDb": 1.26
+    },
+    {
+      "id": "lk-044",
+      "from": "spl-b1-2",
+      "to": "ont-24",
+      "kind": "access",
+      "lengthKm": 0.55,
+      "lossDb": 1.39
+    },
+    {
+      "id": "lk-045",
+      "from": "spl-b2-1",
+      "to": "ont-25",
+      "kind": "access",
+      "lengthKm": 0.36,
+      "lossDb": 1.17
+    },
+    {
+      "id": "lk-046",
+      "from": "spl-b2-1",
+      "to": "ont-26",
+      "kind": "access",
+      "lengthKm": 0.41,
+      "lossDb": 1.24
+    },
+    {
+      "id": "lk-047",
+      "from": "spl-b2-1",
+      "to": "ont-27",
+      "kind": "access",
+      "lengthKm": 0.46,
+      "lossDb": 1.38
+    },
+    {
+      "id": "lk-048",
+      "from": "spl-b2-1",
+      "to": "ont-28",
+      "kind": "access",
+      "lengthKm": 0.36,
+      "lossDb": 1.31
+    },
+    {
+      "id": "lk-049",
+      "from": "spl-b2-2",
+      "to": "ont-29",
+      "kind": "access",
+      "lengthKm": 0.43,
+      "lossDb": 1.19
+    },
+    {
+      "id": "lk-050",
+      "from": "spl-b2-2",
+      "to": "ont-30",
+      "kind": "access",
+      "lengthKm": 0.49,
+      "lossDb": 1.16
+    },
+    {
+      "id": "lk-051",
+      "from": "spl-b2-2",
+      "to": "ont-31",
+      "kind": "access",
+      "lengthKm": 0.35,
+      "lossDb": 1.24
+    },
+    {
+      "id": "lk-052",
+      "from": "spl-b2-2",
+      "to": "ont-32",
+      "kind": "access",
+      "lengthKm": 0.39,
+      "lossDb": 1.3
+    },
+    {
+      "id": "lk-053",
+      "from": "olt-a",
+      "to": "olt-b",
+      "kind": "aggregate",
+      "lengthKm": 4.26,
+      "lossDb": 1.84
+    },
+    {
+      "id": "lk-054",
+      "from": "xcb-a1",
+      "to": "xcb-a2",
+      "kind": "aggregate",
+      "lengthKm": 2.91,
+      "lossDb": 1.44
+    }
+  ]
+}

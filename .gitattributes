@@ -1,0 +1,33 @@
+# 统一以 LF 入库；Unity 文本资产按文本处理，便于 diff
+* text=auto eol=lf
+
+*.cs text diff=csharp
+*.md text
+*.json text
+*.xml text
+*.unity text
+*.prefab text
+*.asset text
+*.mat text
+*.meta text
+*.shader text
+*.cginc text
+*.hlsl text
+
+# 二进制资源
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.psd binary
+*.tga binary
+*.fbx binary
+*.glb binary
+*.dll binary
+*.so binary
+*.aar binary
+*.jar binary
+*.ttf binary
+*.otf binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
